@@ -1,0 +1,7 @@
+numpy
+# optional (pure-numpy fallbacks exist for all of these):
+scipy
+scikit-image
+matplotlib
+tifffile
+h5py
